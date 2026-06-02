@@ -22,6 +22,8 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
+export default Index;
+
 const animals = [
   { name: "Deer", icon: Rabbit },
   { name: "Wild Pigs", icon: Squirrel },
