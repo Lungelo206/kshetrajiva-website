@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import {
   Sprout, Camera, Bell, Mail, SprayCan, History, ShieldCheck,
@@ -73,6 +73,7 @@ function Index() {
             <a href="#device" className="hover:text-[#0b3a23]">Device</a>
             <a href="#research" className="hover:text-[#0b3a23]">Research</a>
             <a href="#contact" className="hover:text-[#0b3a23]">Contact</a>
+            <Link to="/dashboard" className="hover:text-[#0b3a23]">Dashboard</Link>
           </nav>
 
           <a href="#contact" className="inline-flex items-center gap-2 rounded-full bg-[#14532d] text-white px-4 py-2 text-sm font-medium shadow-sm hover:opacity-95 transition">
